@@ -13,7 +13,7 @@ export const projetos = [{
     tecnologia: ["HTML", 'CSS'],
     repositorio: 'https://github.com/Rob0-code/project_page',
 },{
-},{
+
     id:3,
     titulo: 'projeto pagina de evento',
     descricao: 'Primeira pagina feita com HTML e CSS',
