@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import Card from '../Card/Card.jsx'
 import Badge from '../Badge/Badge.jsx'
-import Button from '../Button/Button.jsx'
-import Icone from '../Icone/Icone.jsx'
-import { coresDasTecnologias } from '../../data/tecnologias.js'
 
-function CardProjeto({ titulo, descricao, tecnologias = [] }) {
-    const [curtidas, setCurtidas] = useState(0)
+import { coresDasTecnologias } from '../../data/tecnologias.js'
+import Icone from '../Icone/Icone.jsx'
+
+function CardProjeto({ titulo, descricao, tecnologias = [], repositorio }) {
+  const [curtidas, setCurtidas] = useState(0)
  
   function curtir() {
     setCurtidas((atual) => atual + 1)
@@ -22,8 +22,16 @@ function CardProjeto({ titulo, descricao, tecnologias = [] }) {
         ))}
       </div>
       <div className="cartao__rodape">
-        <Button>Ver projeto</Button>
-                <button
+        <a 
+        className='botao botao--primario'
+        href={repositorio}
+        target='_blank'
+        rel='noreferrer'
+        >
+          ver no GitHub <Icone nome='seta' tamanho={18}/>
+        </a>
+        
+        <button
           type="button"
           className={curtidas > 0 ? 'curtir curtir--ativo' : 'curtir'}
           onClick={curtir}
