@@ -15,7 +15,7 @@ import { useEffect } from "react";
 
 function App() {
   useEffect(() => {
-    document.title = 'Erick Nogueira - Portifólio'
+    document.title = 'Robson Bispo - Portifólio'
   }, [])
 
   return (
