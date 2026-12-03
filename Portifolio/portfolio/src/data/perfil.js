@@ -1,11 +1,11 @@
 export const perfil = {
-    nome: 'Erick Nogueira',
-    usuario: 'Erick' ,
+    nome: 'Robson Bispo',
+    usuario: 'Robson',
     cargo: 'Estudante',
-    cidade: 'Cruz das almas',
-    email: 'erickmachado088@gmail.com',
-    resumo: 'Estou aprendendo etc etc etc',
-    bio: 'Ainda escrecendo...',
+    cidade: 'Cruz das Almas',
+    email: 'rbispo151@gmail.com',
+    resumo: 'Estou aprende etc etc etc',
+    bio: 'ainda escrevendo...',
     habilidades:[
         'HTML',
         'CSS',
@@ -39,4 +39,5 @@ export const perfil = {
     },
   ],
     
+
 }

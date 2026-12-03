@@ -1,22 +1,23 @@
 export const projetos = [{
     id:1,
     titulo: 'Portifolio',
-    descricao: 'primeira pagina feita com HTML e CSS',
-    detalhes: 'Uma pagina etc etc',
-    tecnologias: ['HTML','CSS'],
-    repositorio: 'https://github.com/erickmachado088/Portifolio_Erick_Nogueira.git' ,
+    descricao: 'Primeira pagina feita com HTML e CSS',
+    detalhes: 'uma pagiba etc etc',
+    tecnologias: ["HTML", 'CSS'],
+    repositorio: 'https://github.com/Rob0-code/Portifolio_Robson_'
 },{
     id:2,
-    titulo: 'Aprendendo javascript e typescript',
-    descricao: 'Criando um projeto na empresa junior recodjr',
-    detalhes: 'Aprendendo e ajudando no backend',
-    tecnologias: ['HTML','CSS','JAVASCRIPT','TYPESCRIPT'],
-    repositorio: 'https://github.com/orgs/RecodeJr' ,
-},{   
+    titulo: 'projeto pagina de evento',
+    descricao: 'Primeira pagina feita com HTML e CSS',
+    detalhes: 'uma pagiba etc etc',
+    tecnologias: ["HTML", 'CSS'],
+    repositorio: 'https://github.com/Rob0-code/project_page',
+},{
+
     id:3,
-    titulo: 'Jogo caça-mosca',
-    descricao: 'Criando um jogo simples em html e css sobre matar mosca',
-    detalhes: 'aprofundando o uso de html e css, para ações interativas',
-    tecnologias: ['HTML','CSS','JAVASCRIPT'],
-    repositorio: 'https://github.com/erickmachado088/caca-mosca.git' ,
+    titulo: 'projeto pagina de evento',
+    descricao: 'Primeira pagina feita com HTML e CSS',
+    detalhes: 'uma pagiba etc etc',
+    tecnologias: ["HTML", 'CSS', 'JavaScript'],
+    repositorio: 'https://github.com/Rob0-code/caca_moscas',
 }]
